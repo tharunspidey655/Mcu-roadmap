@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-image: url("doom.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+h1 {
+    margin: 20px 0;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+h2 {
+    margin: 15px 0;
+}
+
+
+p {
+    margin: 15px 0;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+img {
+    margin: 15px;
+    border-radius: 10px;
+}
+
+
+a {
+    display: inline-block;
+    margin: 15px;
+    padding: 12px 20px;
+
+    background-color: #e62429;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+a:hover {
+    background-color: darkred;
+}
+
+
+hr {
+    margin: 30px 0;
+    border: 1px solid white;
+}
+
+
+
+
+.phase-summary {
+    margin: 60px auto;
+    padding: 30px;
+    width: 85%;
+    background: linear-gradient(135deg, #111, #292929);
+    border: 2px solid #b71c1c;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+}
+
+.phase-summary h1 {
+    color: #f6f5f5;
+    letter-spacing: 3px;
+    font-size: 30px;
+}
+
+.phase-summary h2 {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.phase-summary table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+.phase-summary th {
+    background-color: #b71c1c;
+    color: white;
+    padding: 15px;
+    font-size: 17px;
+}
+
+.phase-summary td {
+    padding: 15px;
+    border-bottom: 1px solid #555;
+}
+
+
+
+.phase-summary td:first-child {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.phase-summary a {
+    color: #f8f3f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-text {
+    margin-top: 30px;
+    color: #f7f3f3;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+html {
+    scroll-behavior: smooth;
+}
