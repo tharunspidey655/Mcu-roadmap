@@ -1,383 +1,952 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
-<html>
 <head>
-    <link rel="stylesheet" href="trailer1.css">
-    <h1 id="new"> Your One Stop Destination to Marvel Cimeatic Universe</h1>
-    <img src="Avengers Doomsday Roadmap Poster.png" width="200px"> <br>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090d">
+    <title>MCU Timeline | Marvel Cinematic Universe</title>
+    <link rel="stylesheet" href="trailer.css">
+    <style>
+        /* X-Men section: shows a styled placeholder until the poster image file exists */
+        .poster-fallback{display:none}
+        .poster-wrap.no-img{position:relative;aspect-ratio:2/3;display:block}
+        .poster-wrap.no-img .poster-fallback{
+            position:absolute;inset:0;display:flex;flex-direction:column;
+            align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;
+            background:radial-gradient(circle at 50% 30%,#3a3410,#0d0d12 70%);
+            color:#f5c518;font-weight:700;
+        }
+        #andrew .poster-fallback,#tobey .poster-fallback{color:#ff4a4f;background:radial-gradient(circle at 50% 30%,#3a1012,#0d0d12 70%)}
+        .poster-fallback b{font-size:4rem;line-height:1;letter-spacing:.05em}
+        .poster-fallback span{font-size:.95rem;color:#f2f2f6;text-transform:uppercase;letter-spacing:.08em}
+    </style>
 </head>
-</html>
-
-<html>
+ 
 <body>
-    <h1> Phases In MCU:</h1>
-    <h3> Phase 1</h3>
-    <h3> Phase 2</h3>
-    <h3> Phase 3</h3>
-    <h3> Phase 4</h3>
-    <h3> Phase 5</h3>
-    <h3> Phase 6</h3>
-    <h3>        </h3>
-    <h3>        </h3>
-    <h3>        </h3>
-</body>
-</html>
+ 
+<header class="site-header">
+    <a class="brand" href="#home">MARVEL <span>UNIVERSE</span></a>
+ 
+    <nav>
+        <a href="#phases">Timeline</a>
+        <a href="#phase-six">Phase 6</a>
+        <a href="#latest">Upcoming</a>
+        <a href="#xmen">X-Men</a>
+        <a href="#andrew">Andrew</a>
+        <a href="#tobey">Tobey</a>
+    </nav>
+</header>
+ 
+<main id="home">
+ 
+    <!-- HERO SECTION -->
+    <section class="hero">
+ 
+        <div class="hero-content">
+            <p class="eyebrow">THE INFINITY SAGA • THE MULTIVERSE SAGA</p>
+ 
+            <h1>
+                YOUR ULTIMATE<br>
+                <span>MCU TIMELINE</span>
+            </h1>
+ 
+            <p class="hero-copy">
+                One universe. Countless heroes. Every story connected.<br>
+                Explore the Marvel Cinematic Universe, phase by phase.
+            </p>
+ 
+            <a class="primary-btn" href="#phases">
+                EXPLORE THE TIMELINE <span>↓</span>
+            </a>
+        </div>
+ 
+        <div class="hero-art">
+            <img src="Avengers Doomsday Roadmap Poster.png"
+                 alt="Avengers Doomsday Roadmap">
+        </div>
+ 
+        <div class="hero-glow"></div>
+ 
+    </section>
+ 
+ 
+    <!-- PHASE NAVIGATION -->
+    <section class="phase-nav" id="phases">
+ 
+        <div class="section-heading">
+            <p class="eyebrow">THE BIG PICTURE</p>
+            <h2>EXPLORE THE <span>PHASES</span></h2>
+            <p>Jump straight into a chapter of the MCU.</p>
+        </div>
+ 
+        <div class="phase-links">
+ 
+            <a href="#phase-one">
+                <b>01</b>
+                <span>Phase One</span>
+            </a>
+ 
+            <a href="#phase-two">
+                <b>02</b>
+                <span>Phase Two</span>
+            </a>
+ 
+            <a href="#phase-three">
+                <b>03</b>
+                <span>Phase Three</span>
+            </a>
+ 
+            <a href="#phase-four">
+                <b>04</b>
+                <span>Phase Four</span>
+            </a>
+ 
+            <a href="#phase-five">
+                <b>05</b>
+                <span>Phase Five</span>
+            </a>
+ 
+            <a href="#phase-six">
+                <b>06</b>
+                <span>Phase Six</span>
+            </a>
+ 
+            <a href="#xmen">
+                <b>X</b>
+                <span>X-Men Universe</span>
+            </a>
+ 
+            <a href="#andrew">
+                <b>AG</b>
+                <span>Andrew Universe</span>
+            </a>
+ 
+            <a href="#tobey">
+                <b>TM</b>
+                <span>Tobey Universe</span>
+            </a>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- PHASE 6 -->
+    <section class="timeline-section" id="phase-six">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">PHASE 06</span>
+ 
+            <div>
+                <p class="eyebrow">THE MULTIVERSE SAGA</p>
+                <h2>THE NEXT CHAPTER</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card featured" id="latest">
+ 
+                <div class="poster-wrap">
+                    <img src="doom.webp" alt="Avengers Doomsday">
+                </div>
+ 
+                <div class="movie-info">
+                    <span class="tag">UPCOMING • 2026</span>
+ 
+                    <h3>Avengers: Doomsday</h3>
+ 
+                    <p>
+                        The next Avengers chapter is on the horizon.
+                        Get ready for a new battle that could change
+                        the MCU forever.
+                    </p>
+ 
+                    <a class="movie-link"
+                       href="https://youtu.be/Wb8Tq_HD4E8?si=fjamEnqhkDVKV3Dk"
+                       target="_blank" rel="noopener">
+                        WATCH TRAILER ↗
+                    </a>
+                </div>
+ 
+            </article>
+ 
+ 
+            <article class="movie-card">
+ 
+                <div class="poster-wrap">
+                    <img src="spiderman.jpeg" alt="Spider-Man Brand New Day">
+                </div>
+ 
+                <div class="movie-info">
+                    <span class="tag">UPCOMING • 2026</span>
+ 
+                    <h3>Spider-Man: Brand New Day</h3>
+ 
+                    <p>
+                        A new day begins for Peter Parker.
+                        Check out the trailer and movie details.
+                    </p>
+ 
+                    <a class="movie-link"
+                       href="https://youtu.be/62bIsvRcPv0?si=MnvLY-TkLuzYd-3S"
+                       target="_blank" rel="noopener">
+                        WATCH TRAILER ↗
+                    </a>
+ 
+                    <a class="text-link"
+                       href="https://www.imdb.com/title/tt22084616"
+                       target="_blank" rel="noopener">
+                        IMDb details ↗
+                    </a>
+                </div>
+ 
+            </article>
 
-<html>
-<head>
-    <h3>        </h3>
-    <h3>        </h3>
-    <h3>        </h3>
-    <h3>        </h3>
-    <h1 id="phase6">Phase 6:</h1>
-     
-    <h1>Avengers Doomsday Trailer(2026)</h1>
-    <h2>(Not Released Yet)</h2>
-    <img src="doom.webp" width="200px"> <br>
-    <a href="https://youtu.be/Wb8Tq_HD4E8?si=fjamEnqhkDVKV3Dk">Click this to open Avengers Doomsday trailer</a>
-</head>
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="tfffs.jpeg" alt="The Fantastic Four: First Steps">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2025</span>
+                    <h3>The Fantastic Four: First Steps</h3>
+                    <a class="movie-link" href="https://youtu.be/18QQWa5MEcs?si=3qAJos11tIRdbFI5" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- PHASE 5 -->
+    <section class="timeline-section" id="phase-five">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">PHASE 05</span>
+ 
+            <div>
+                <p class="eyebrow">THE MULTIVERSE SAGA</p>
+                <h2>PHASE FIVE(2023-2025)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="thunder.jpg" alt="Thunderbolts">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2025</span>
+                    <h3>Thunderbolts*</h3>
+                    <a class="movie-link" href="https://youtu.be/-sAOWhvheK8?si=994Efs4AjEHV55xj" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
 
-</html>
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="cabnw.jpeg" alt="Captain America: Brave New World">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2025</span>
+                    <h3>Captain America: Brave New World</h3>
+                    <a class="movie-link" href="https://youtu.be/1pHDWnXmK7Y?si=uWCWFszvPgGtBvW9" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="dw.jpeg" alt="Deadpool and Wolverine">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2024</span>
+                    <h3>Deadpool &amp; Wolverine</h3>
+                    <a class="movie-link" href="https://youtu.be/73_1biulkYk?si=Zt4vyFcrDWMf76IR" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="marvels.jpeg" alt="The Marvels">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2023</span>
+                    <h3>The Marvels</h3>
+                    <a class="movie-link" href="https://youtu.be/wS_qbDztgVY?si=Yj7dW7JKHgQBmm2F" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="gotg3.jpeg" alt="Guardians of the Galaxy Vol. 3">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2023</span>
+                    <h3>Guardians of the Galaxy Vol. 3</h3>
+                    <a class="movie-link" href="https://youtu.be/JqcncLPi9zw?si=tiTm4KuHH4wpPulJ" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="amwq.jpeg" alt="Ant-Man and the Wasp: Quantumania">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2023</span>
+                    <h3>Ant-Man and the Wasp: Quantumania</h3>
+                    <a class="movie-link" href="https://youtu.be/ZlNFpri-Y40?si=-FrgvK9tFqyJGUT6" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- PHASE 4 -->
+    <section class="timeline-section" id="phase-four">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">PHASE 04</span>
+ 
+            <div>
+                <p class="eyebrow">THE MULTIVERSE SAGA</p>
+                <h2>PHASE FOUR(2021-2022)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="bpwf.jpeg" alt="Black Panther Wakanda Forever">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2022</span>
+                    <h3>Black Panther: Wakanda Forever</h3>
+                    <a class="movie-link" href="https://youtu.be/RlOB3UALvrQ?si=jPwpLlkQ4hpxEBPg" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="tlat.jpeg" alt="Thor: Love and Thunder">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2022</span>
+                    <h3>Thor: Love and Thunder</h3>
+                    <a class="movie-link" href="https://youtu.be/Go8nTmfrQd8?si=cBqs_M1tzka1cuD6" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="dsmm.jpeg" alt="Doctor Strange Multiverse of Madness">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2022</span>
+                    <h3>Doctor Strange in the Multiverse of Madness</h3>
+                    <a class="movie-link" href="https://youtu.be/aWzlQ2N6qqg?si=jILjETCp5SsBVIUz" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="snw.jpg" alt="Spider-Man No Way Home">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2021</span>
+                    <h3>Spider-Man: No Way Home</h3>
+                    <a class="movie-link" href="https://youtu.be/JfVOs4VSpmA?si=w4SYlEvZ2I8kVTme" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="els.jpeg" alt="Eternals">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2021</span>
+                    <h3>Eternals</h3>
+                    <a class="movie-link" href="https://youtu.be/x_me3xsvDgk?si=adI3q6une-BiJGL4" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
 
-<html>
-<head>
-    
-     <h1>Spiderman Brand New Day(2026)</h1>
-    
-  
-    <img src="spiderman.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/62bIsvRcPv0?si=MnvLY-TkLuzYd-3S">Click this to open spiderman brand new day trailer</a>
-    <a href="https://www.imdb.com/title/tt22084616">Click This to open Spiderman Brand New Day IMDB review</a>
-    <link rel="stylesheet" href="trailer1.css">  
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="sclotr.jpeg" alt="Shang-Chi and the Legend of the Ten Rings">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2021</span>
+                    <h3>Shang-Chi and the Legend of the Ten Rings</h3>
+                    <a class="movie-link" href="https://youtu.be/8YjFbMbfXaQ?si=CFxzkfsLkaeyyIJ5" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="black.jpeg" alt="Black Widow">
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2021</span>
+                    <h3>Black Widow</h3>
+                    <a class="movie-link" href="https://youtu.be/ybji16u608U?si=Et0CwPwIMATfoZDq" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
 
  
-</head>
+ 
+    <!-- PHASE 3 -->
+    <section class="timeline-section" id="phase-three">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">PHASE 03</span>
+ 
+            <div>
+                <p class="eyebrow">THE INFINITY SAGA</p>
+                <h2>PHASE THREE(2016-2019)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="sffh.jpeg" alt="Spider-Man Far From Home"></div>
+                <div class="movie-info">
+                    <span class="tag">2019</span>
+                    <h3>Spider-Man: Far From Home</h3>
+                    <a class="movie-link" href="https://youtu.be/Nt9L1jCKGnE?si=j1F94HSgzR3_MXhz" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="endgame.jpeg" alt="Avengers Endgame"></div>
+                <div class="movie-info">
+                    <span class="tag">2019</span>
+                    <h3>Avengers: Endgame</h3>
+                    <a class="movie-link" href="https://youtu.be/TcMBFSGVi1c?si=S5hI30hSA3HI9XzN" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="cmarvel.jpeg" alt="Captain Marvel"></div>
+                <div class="movie-info">
+                    <span class="tag">2019</span>
+                    <h3>Captain Marvel</h3>
+                    <a class="movie-link" href="https://youtu.be/Z1BCujX3pw8?si=5mZbKWpmQJHM8gPc" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="aatw.jpeg" alt="Ant-Man and the Wasp"></div>
+                <div class="movie-info">
+                    <span class="tag">2018</span>
+                    <h3>Ant-Man and the Wasp</h3>
+                    <a class="movie-link" href="https://youtu.be/UUkn-enk2RU?si=06O1HoxSDOvXa8lJ" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="iw.jpeg" alt="Avengers Infinity War"></div>
+                <div class="movie-info">
+                    <span class="tag">2018</span>
+                    <h3>Avengers: Infinity War</h3>
+                    <a class="movie-link" href="https://youtu.be/6ZfuNTqbHE8?si=ffvJJZymrhaFthbn" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="bp.jpeg" alt="Black Panther"></div>
+                <div class="movie-info">
+                    <span class="tag">2018</span>
+                    <h3>Black Panther</h3>
+                    <a class="movie-link" href="https://youtu.be/xjDjIWPwcPU?si=bokWs39pc5aCYldm" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="thor3.jpeg" alt="Thor Ragnarok"></div>
+                <div class="movie-info">
+                    <span class="tag">2017</span>
+                    <h3>Thor: Ragnarok</h3>
+                    <a class="movie-link" href="https://youtu.be/ue80QwXMRHg?si=OZ3tWOatl9UGPnIt" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+
+             <article class="movie-card">
+                <div class="poster-wrap"><img src="sh.jpeg" alt="Spider-Man Homecoming"></div>
+                <div class="movie-info">
+                    <span class="tag">2017</span>
+                    <h3>Spider-Man: Homecoming</h3>
+                    <a class="movie-link" href="https://youtu.be/DiTECkLZ8HM?si=zpi_cXP76sSa1ez7" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="gotg2.jpeg" alt="Guardians of the Galaxy Vol. 2"></div>
+                <div class="movie-info">
+                    <span class="tag">2017</span>
+                    <h3>Guardians of the Galaxy Vol. 2</h3>
+                    <a class="movie-link" href="https://youtu.be/wUn05hdkhjM?si=cB1MJRJ1TMciB78M" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            
+             <article class="movie-card">
+                <div class="poster-wrap"><img src="ds.jpeg" alt="Doctor Strange"></div>
+                <div class="movie-info">
+                    <span class="tag">2017</span>
+                    <h3>Doctor Strange</h3>
+                    <a class="movie-link" href="https://youtu.be/WxwSmlQlt9o?si=Bm0p9RO_vG_ZSmGT" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="cacw.jpeg" alt="Captain America Civil War"></div>
+                <div class="movie-info">
+                    <span class="tag">2016</span>
+                    <h3>Captain America: Civil War</h3>
+                    <a class="movie-link" href="https://youtu.be/43NWzay3W4s?si=hUYwtgC7T0U4Fsu7" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- PHASE 2 -->
+    <section class="timeline-section" id="phase-two">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">PHASE 02</span>
+ 
+            <div>
+                <p class="eyebrow">THE INFINITY SAGA</p>
+                <h2>PHASE TWO(2013-2015)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="am.jpeg" alt="Ant-Man"></div>
+                <div class="movie-info">
+                    <span class="tag">2015</span>
+                    <h3>Ant-Man</h3>
+                    <a class="movie-link" href="https://youtu.be/cx3joJnXydc?si=1il2adfsU_0BurD2" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="aou.jpeg" alt="Avengers Age of Ultron"></div>
+                <div class="movie-info">
+                    <span class="tag">2015</span>
+                    <h3>Avengers: Age of Ultron</h3>
+                    <a class="movie-link" href="https://youtu.be/JAUoeqvedMo?si=IbZnBniIrhTJnDT7" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="gotg1.jpeg" alt="Guardians of the Galaxy"></div>
+                <div class="movie-info">
+                    <span class="tag">2014</span>
+                    <h3>Guardians of the Galaxy</h3>
+                    <a class="movie-link" href="https://youtu.be/d96cjJhvlMA?si=xzje1QjoYtDFBS1s" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="cws.jpeg" alt="Captain America Winter Soldier"></div>
+                <div class="movie-info">
+                    <span class="tag">2014</span>
+                    <h3>Captain America: The Winter Soldier</h3>
+                    <a class="movie-link" href="https://youtu.be/tbayiPxkUMM?si=feLc2nISmrxawvkW" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="thor2.jpeg" alt="Thor The Dark World"></div>
+                <div class="movie-info">
+                    <span class="tag">2013</span>
+                    <h3>Thor: The Dark World</h3>
+                    <a class="movie-link" href="https://youtu.be/npvJ9FTgZbM?si=oA5MJBCKngvvKoZj" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="im3.jpeg" alt="Iron Man 3"></div>
+                <div class="movie-info">
+                    <span class="tag">2013</span>
+                    <h3>Iron Man 3</h3>
+                    <a class="movie-link" href="https://youtu.be/f_h95mEd4TI?si=1X4zIhfSRHBNFMWl" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- PHASE 1 -->
+    <section class="timeline-section" id="phase-one">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">PHASE 01</span>
+ 
+            <div>
+                <p class="eyebrow">THE INFINITY SAGA</p>
+                <h2>PHASE ONE(2008-2012)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="the avengers.jpeg" alt="The Avengers"></div>
+                <div class="movie-info">
+                    <span class="tag">2012</span>
+                    <h3>The Avengers</h3>
+                    <a class="movie-link" href="https://youtu.be/hIR8Ar-Z4hw?si=u5mwjrDwDpMIHYLE" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="cafa.jpeg" alt="Captain America The First Avenger"></div>
+                <div class="movie-info">
+                    <span class="tag">2011</span>
+                    <h3>Captain America: The First Avenger</h3>
+                    <a class="movie-link" href="https://youtu.be/6j2IJlC6gic?si=6ptROxVv4flUV7yU" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="thor.jpeg" alt="Thor"></div>
+                <div class="movie-info">
+                    <span class="tag">2011</span>
+                    <h3>Thor</h3>
+                    <a class="movie-link" href="https://youtu.be/JOddp-nlNvQ?si=YjKpTqUckUmDu9wc" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="im2.jpeg" alt="IronMan 2"></div>
+                <div class="movie-info">
+                    <span class="tag">2010</span>
+                    <h3>Iron Man 2</h3>
+                    <a class="movie-link" href="https://youtu.be/wKtcmiifycU?si=vBfcXfHus7VKE4TK" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="hulk.jpeg" alt="The Incredible Hulk"></div>
+                <div class="movie-info">
+                    <span class="tag">2008</span>
+                    <h3>The Incredible Hulk</h3>
+                    <a class="movie-link" href="https://youtu.be/xbqNb2PFKKA?si=MY2Y11tgfsrFgZSN" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap"><img src="im1.jpeg" alt="Iron Man"></div>
+                <div class="movie-info">
+                    <span class="tag">2008</span>
+                    <h3>Iron Man</h3>
+                    <a class="movie-link" href="https://youtu.be/8ugaeA-nMTc?si=pil1vmuOwGcLjNhO" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+ 
+    <!-- FOX X-MEN UNIVERSE -->
+    <section class="timeline-section" id="xmen">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">FOX</span>
+ 
+            <div>
+                <p class="eyebrow">20TH CENTURY FOX • THE X-MEN SAGA</p>
+                <h2>X-MEN UNIVERSE(2000-2020)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="nm.jpeg" alt="The New Mutants" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>The New Mutants</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2020</span>
+                    <h3>The New Mutants</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=The+New+Mutants+2020+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="xmdp.jpeg" alt="Dark Phoenix" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>Dark Phoenix</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2019</span>
+                    <h3>Dark Phoenix</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Dark+Phoenix+2019+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="dp2.jpeg" alt="Deadpool 2" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>Deadpool 2</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2018</span>
+                    <h3>Deadpool 2</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Deadpool+2+2018+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="logan.jpeg" alt="Logan" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>Logan</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2017</span>
+                    <h3>Logan</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Logan+2017+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="xma.jpeg" alt="X-Men: Apocalypse" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X-Men: Apocalypse</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2016</span>
+                    <h3>X-Men: Apocalypse</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X-Men%3A+Apocalypse+2016+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="dp1.jpeg" alt="Deadpool" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>Deadpool</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2016</span>
+                    <h3>Deadpool</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Deadpool+2016+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="xmdofp.jpeg" alt="X-Men: Days of Future Past" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X-Men: Days of Future Past</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2014</span>
+                    <h3>X-Men: Days of Future Past</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X-Men%3A+Days+of+Future+Past+2014+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="wolverine.jpeg" alt="The Wolverine" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>The Wolverine</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2013</span>
+                    <h3>The Wolverine</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=The+Wolverine+2013+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="xmfc.jpeg" alt="X-Men: First Class" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X-Men: First Class</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2011</span>
+                    <h3>X-Men: First Class</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X-Men%3A+First+Class+2011+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="xmow.jpeg" alt="X-Men Origins: Wolverine" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X-Men Origins: Wolverine</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2009</span>
+                    <h3>X-Men Origins: Wolverine</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X-Men+Origins%3A+Wolverine+2009+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="xmls.jpeg" alt="X-Men: The Last Stand" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X-Men: The Last Stand</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2006</span>
+                    <h3>X-Men: The Last Stand</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X-Men%3A+The+Last+Stand+2006+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="x2.jpeg" alt="X2: X-Men United" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X2: X-Men United</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2003</span>
+                    <h3>X2: X-Men United</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X2%3A+X-Men+United+2003+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="x1.jpeg" alt="X-Men" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>X</b><span>X-Men</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2000</span>
+                    <h3>X-Men</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=X-Men+2000+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+
+    
+    <!-- ANDREW GARFIELD UNIVERSE -->
+        <div class="phase-heading">
+            <span class="phase-number">SONY</span>
+            
+ 
+            <div>
+                <p class="eyebrow">SONY PICTURES • THE AMAZING SPIDER-MAN SERIES (2012-2014)</p>
+                <p class="eyebrow">Not necessarily needed to watch Doomsday</p>
+                <h2>ANDREW GARFIELD UNIVERSE(2012-2014)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="tasm2.jpeg" alt="The Amazing Spider-Man 2" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>A</b><span>The Amazing Spider-Man 2</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2014</span>
+                    <h3>The Amazing Spider-Man 2</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=The+Amazing+Spider-Man+2+2014+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="tasm1.jpeg" alt="The Amazing Spider-Man" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>A</b><span>The Amazing Spider-Man</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2012</span>
+                    <h3>The Amazing Spider-Man</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=The+Amazing+Spider-Man+2012+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+    <!-- TOBEY MAGUIRE UNIVERSE -->
+    <section class="timeline-section" id="tobey">
+ 
+        <div class="phase-heading">
+            <span class="phase-number">SONY</span>
+ 
+            <div>
+                <p class="eyebrow">SONY PICTURES • THE RAIMI TRILOGY</p>
+                <h2>TOBEY MAGUIRE UNIVERSE(2002-2007)</h2>
+            </div>
+        </div>
+ 
+        <div class="movie-grid">
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="ssm3.jpeg" alt="Spider-Man 3" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>T</b><span>Spider-Man 3</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2007</span>
+                    <h3>Spider-Man 3</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Spider-Man+3+2007+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="ssm2.jpeg" alt="Spider-Man 2" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>T</b><span>Spider-Man 2</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2004</span>
+                    <h3>Spider-Man 2</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Spider-Man+2+2004+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+            <article class="movie-card">
+                <div class="poster-wrap">
+                    <img src="ssm1.jpeg" alt="Spider-Man" onerror="this.parentNode.classList.add('no-img');this.remove()">
+                    <div class="poster-fallback"><b>T</b><span>Spider-Man</span></div>
+                </div>
+                <div class="movie-info">
+                    <span class="tag">2002</span>
+                    <h3>Spider-Man</h3>
+                    <a class="movie-link" href="https://www.youtube.com/results?search_query=Spider-Man+2002+official+trailer" target="_blank" rel="noopener">WATCH TRAILER ↗</a>
+                </div>
+            </article>
+ 
+        </div>
+    </section>
+ 
+</main>
+ 
+ 
+<!-- FOOTER -->
+<footer>
+    <p>MADE FOR MARVEL FANS</p>
+ 
+    <span>
+        Fan-made timeline • Not affiliated with Marvel Studios
+    </span>
+ 
+    <a href="#home">BACK TO TOP ↑</a>
+</footer>
+ 
+</body>
 </html>
-
-
-<html>
-<head>
-    <h1 id="phase5">Phase 5:</h1>
-    <h1>Thunderbolts(2025)</h1>
-    <img src="thunder.jpg" width="200px"> <br>
-    <a href="https://youtu.be/-sAOWhvheK8?si=994Efs4AjEHV55xj">Click this to open Thunderbolts Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Deadpool and Wolverine(2024)</h1>
-    <img src="dw.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/73_1biulkYk?si=Zt4vyFcrDWMf76IR">Click this to open Deadpool and Wolverine Trailer</a>
-
-</head>   
-</html>
-
-
-
-
-<html>
-<head>
-    <h1>Guardians Of The Galaxy Vol.3(2023)</h1>
-    <img src="gotg3.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/JqcncLPi9zw?si=tiTm4KuHH4wpPulJ">Click this to open Guardians Of The Galaxy Vol.3 Trailer</a>
-
-</head>   
-</html>
-
-
-
-<html>
-<head>
-    <h1 id="phase4">Phase 4:</h1>
-    <h1>Black Panther Wakanda Forever(2022)</h1>
-    <img src="bpwf.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/RlOB3UALvrQ?si=jPwpLlkQ4hpxEBPg">Click this to open Black Panther Wakanda Forever Trailer</a>
-
-</head>   
-</html>
-
-<html>
-<head>
-    <h1>Doctor Strange and the Multiverse of Madness(2022)</h1>
-    <img src="dsmm.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/aWzlQ2N6qqg?si=jILjETCp5SsBVIUz">Click this to open Doctor Strange and the Multiverse of Madness Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-
-    <h1>Spiderman No Way Home(2021)</h1>
-    <img src="snw.jpg" width="200px"> <br>
-    <a href="https://youtu.be/JfVOs4VSpmA?si=w4SYlEvZ2I8kVTme">Click this to open Spiderman No Way Home Trailer</a>
-
-</head>   
-</html>
-
-                                                                         
-<html>
-<head>
-    <h1 id="phase3">Phase 3:</h1>
-    <h1>Spiderman Far From Home(2019)</h1>
-    <img src="sffh.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/Nt9L1jCKGnE?si=j1F94HSgzR3_MXhz">Click this to open Spiderman Far From Home Trailer</a>
-
-</head>   
-</html>
-
-<html>
-<head>
-
-    <h1>Avengers Endgame(2019)</h1>
-    <img src="endgame.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/TcMBFSGVi1c?si=S5hI30hSA3HI9XzN">Click this to open Avengers Endgame Trailer</a>
-
-</head>   
-</html>
-
-<html>
-<head>
-    <h1>Avengers Infinity War(2018)</h1>
-    <img src="iw.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/6ZfuNTqbHE8?si=ffvJJZymrhaFthbn">Click this to open Avengers Infinity War Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Black Panther(2018)</h1>
-    <img src="bp.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/xjDjIWPwcPU?si=bokWs39pc5aCYldm">Click this to open Black Panther Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Thor Rangnarok(2017)</h1>
-    <img src="thor3.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/ue80QwXMRHg?si=OZ3tWOatl9UGPnIt">Click this to open Thor Rangnarok Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Guardians Of The Galaxy 2(2017)</h1>
-    <img src="gotg2.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/wUn05hdkhjM?si=cB1MJRJ1TMciB78M">Click this to open Guardians Of The Galaxy 2 Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Spiderman Homecoming(2017)</h1>
-    <img src="sh.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/DiTECkLZ8HM?si=zpi_cXP76sSa1ez7">Click this to open Spiderman Homecoming Trailer</a>
-
-</head>   
-</html>
-
-<html>
-<head>
-    <h1>Captain America: Civil War(2016)</h1>
-    <img src="cacw.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/43NWzay3W4s?si=hUYwtgC7T0U4Fsu7">Click this to open Captain America: Civil War Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1 id="phase2">Phase 2:</h1>
-    <h1>Avengers Age Of Ultron(2015)</h1>
-    <img src="aou.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/JAUoeqvedMo?si=IbZnBniIrhTJnDT7">Click this to open Avengers Age Of Ultron Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Guardians Of The Galaxy(2014)</h1>
-    <img src="gotg1.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/d96cjJhvlMA?si=xzje1QjoYtDFBS1s">Click this to open Guardians Of The Galaxy Trailer</a>
-
-</head>   
-</html>
-
-<html>
-<head>
-    <h1>Captain America: Winter Soldier(2014)</h1>
-    <img src="cws.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/tbayiPxkUMM?si=feLc2nISmrxawvkW">Click this to open Captain America: Winter Soldier Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Thor The Dark World(2013)</h1>
-    <img src="thor2.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/npvJ9FTgZbM?si=oA5MJBCKngvvKoZj">Click this to open Thor The Dark World Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Ironman 3(2013)</h1>
-    <img src="im3.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/f_h95mEd4TI?si=1X4zIhfSRHBNFMWl">Click this to open Ironman 3 Trailer</a>
-
-</head>   
-</html>
-
- <html>
-<head>
-    <h1 id="phase1">Phase 1:</h1>
-    <h1>The Avengers(2012)</h1>
-    <img src="the avengers.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/hIR8Ar-Z4hw?si=u5mwjrDwDpMIHYLE">Click this to open The Avengers Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Captain America The First Avenger(2011)</h1>
-    <img src="cafa.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/6j2IJlC6gic?si=6ptROxVv4flUV7yU">Click this to open Captain America The First Avenger Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Thor(2011)</h1>
-    <img src="thor.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/JOddp-nlNvQ?si=YjKpTqUckUmDu9wc">Click this to open Thor Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>Iron Man 2(2010)</h1>
-    <img src="im2.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/wKtcmiifycU?si=vBfcXfHus7VKE4TK">Click this to open Iron Man 2 Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>The Incredible Hulk(2008)</h1>
-    <img src="hulk.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/xbqNb2PFKKA?si=MY2Y11tgfsrFgZSN">Click this to open The Incredible Hulk Trailer</a>
-
-</head>   
-</html>
-
-
-<html>
-<head>
-    <h1>The Iron Man(2008)</h1>
-    <img src="im1.jpeg" width="200px"> <br>
-    <a href="https://youtu.be/8ugaeA-nMTc?si=pil1vmuOwGcLjNhO">Click this to open The Iron Man Trailer</a>
-
-</head>   
-</html>
-
-
-<section class="phase-summary">
-
-    <h1>MARVEL CINEMATIC UNIVERSE</h1>
-    <h2>Complete Phase Overview</h2>
-
-    <table>
-        <tr>
-            <th>Phase</th>
-            <th>Release Period</th>
-            <th>Movies</th>
-            <th>Explore</th>
-        </tr>
-
-        <tr>
-            <td>Phase 1</td>
-           
-            <td>2008 - 2012</td>
-            <td>6 Movies</td>
-            <td><a href="#phase1">Explore Phase 1</a></td>
-        </tr>
-
-        <tr>
-            <td>Phase 2</td>
-            <td>2013 - 2015</td>
-            <td>6 Movies</td>
-            <td><a href="#phase2">Explore Phase 2</a></td>
-        </tr>
-
-        <tr>
-            <td>Phase 3</td>
-
-            <td>2016 - 2019</td>
-            <td>11 Movies</td>
-            <td><a href="#phase3">Explore Phase 3</a></td>
-        </tr>
-
-        <tr>
-            <td>Phase 4</td>
-
-            <td>2021 - 2022</td>
-            <td>7 Movies</td>
-            <td><a href="#phase4">Explore Phase 4</a></td>
-        </tr>
-
-        <tr>
-            <td>Phase 5</td>
-            <td>2023 - 2025</td>
-            <td>6 Movies</td>
-            <td><a href="#phase5">Explore Phase 5</a></td>
-        </tr>
-
-        <tr>
-            <td>Phase 6</td>
-            <td>2025 onwards</td>
-            <td>Upcoming Projects</td>
-            <td><a href="#phase6">Explore Phase 6</a></td>
-        </tr>
-        
-        <tr>
-            <td><a href="#new">Browse To Top</a></td>
-        </tr>
-    </table>
-
-    <p class="footer-text">
-        ONE UNIVERSE. COUNTLESS STORIES. ONE MARVEL.
-    </p>
-
-</section>
+ 
+ 
+ 
+ 
+ 
+ 
